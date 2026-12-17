@@ -1,0 +1,133 @@
+/* styling for the bodies */
+body {
+  /* sets the font family */
+  font-family: 'Times New Roman', Times, serif, sans-serif;
+  /* sets the background color */
+  background-color: #f4f6f8;
+  /* sets the text color */
+  color: #333;
+  /* add margin */
+  margin: 20px;
+}
+
+/* styling for the navigation menus */
+nav {
+  /* set the dark background color */
+  background-color: #1e222d;
+  /* add padding inside the bar */
+  padding: 15px 20px;
+  /* add a bottom accent border */
+  border-bottom: 3px solid #d14936;
+  /* round the corners slightly */
+  border-radius: 6px;
+  /* add space below the navigation bar */
+  margin-bottom: 20px;
+}
+
+/* styling for links inside the navigation menus */
+nav a {
+  /* add margin from the right */
+  margin-right: 15px;
+  /* make the text bold */
+  font-weight: bold;
+  /* change the text color for the navigation menus */
+  color: #f0f4f8;
+  /* remove the default underline */
+  text-decoration: none;
+  /* add padding for a button-like feel */
+  padding: 6px 12px;
+  /* round the link corners */
+  border-radius: 4px;
+}
+
+/* styling for hovered or active navigation links */
+nav a:hover, nav a.active {
+  /* highlight background in Mars red */
+  background-color: #d14936;
+  /* keep text white */
+  color: #ffffff;
+}
+
+/* styling for the main page content container */
+.container {
+  /* restrict maximum width for readability */
+  max-width: 750px;
+  /* center the container on the page */
+  margin: 0 auto;
+  /* set white card background */
+  background-color: #ffffff;
+  /* add internal spacing */
+  padding: 25px;
+  /* round the container corners */
+  border-radius: 8px;
+  /* add a subtle drop shadow */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* styling for the dark countdown timer box */
+.countdown-box {
+  /* set dark space background */
+  background-color: #1e222d;
+  /* set text color to white */
+  color: #ffffff;
+  /* add padding inside the box */
+  padding: 25px;
+  /* round the box corners */
+  border-radius: 8px;
+  /* center align the clock text */
+  text-align: center;
+  /* add vertical spacing */
+  margin: 20px 0;
+}
+
+/* styling for the large countdown numbers */
+.clock-display {
+  /* increase font size for visibility */
+  font-size: 30px;
+  /* make the clock numbers bold */
+  font-weight: bold;
+  /* highlight numbers in orange-gold */
+  color: #ff8c42;
+  /* add top and bottom spacing */
+  margin: 10px 0;
+}
+
+/* styling for the dynamic status alert banner */
+.status-banner {
+  /* set light warm alert background */
+  background-color: #fff3cd;
+  /* add a thick red left accent border */
+  border-left: 5px solid #d14936;
+  /* add internal padding */
+  padding: 15px;
+  /* increase font size */
+  font-size: 18px;
+  /* make the status message bold */
+  font-weight: bold;
+  /* set dark readable text */
+  color: #222;
+  /* add space above the banner */
+  margin-top: 15px;
+}
+
+/* styling for form inputs */
+input, select {
+  /* set the display to block style */
+  display: block;
+  /* set the top margin */
+  margin-top: 5px;
+  /* set the bottom margin */
+  margin-bottom: 12px;
+  /* set the padding */
+  padding: 6px;
+  /* set the width */
+  width: 280px;
+}
+
+/* styling for error messages */
+.error {
+  /* set the text color to red */
+  color: red;
+  /* change the font size */
+  font-size: 14px;
+}
